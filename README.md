@@ -2,6 +2,7 @@
 
 **Página de práctica de Bootstrap 4 con navegación, presentación de una conferencia y ejercicios de grilla.**
 
+![Tecnología · HTML + Bootstrap 4](https://img.shields.io/badge/Tecnolog%C3%ADa-HTML%20%2B%20Bootstrap%204-34465A?style=flat-square)
 [![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/Bootstrap4-Course-Platzi)
 [![Verificaciones](https://github.com/GermanBartoli/Bootstrap4-Course-Platzi/actions/workflows/jekyll-gh-pages.yml/badge.svg)](https://github.com/GermanBartoli/Bootstrap4-Course-Platzi/actions/workflows/jekyll-gh-pages.yml)
 
